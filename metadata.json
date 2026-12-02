@@ -1,0 +1,6 @@
+{
+  "name": "ReceptTár — Hálózati Recept Adatbázis",
+  "description": "Platformfüggetlen, helyi hálózaton futó recept adatbázis automatikus URL, szöveg és szkennelt PDF beolvasással, hozzávaló méretezéssel és kétféle nyomtatási móddal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
